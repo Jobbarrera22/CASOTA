@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- CAMBIAR AQUÍ: Título de la ventana 2 (Segmento objetivo) -->
+  <title>Explora Perú · Elige tu perfil</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="css/segmento.css">
+</head>
+<body data-page="segmento">
+
+  <!-- =========================================================================
+       VENTANA 2: SELECCIÓN DE SEGMENTO (segmento.html + css/segmento.css + js/segmento.js)
+       Las 3 tarjetas se cargan desde CONFIG.segments en app.js
+       ========================================================================= -->
+  <header class="onb-top">
+    <a href="index.html" class="brand">
+      <span class="brand-logo" id="segBrandLogo">EP</span>
+      <span class="brand-name" id="segBrandName">Explora Perú</span>
+    </a>
+
+    <ol class="stepper" aria-label="Progreso del registro">
+      <li class="step done"><span class="step-dot">✓</span><span class="step-label">Cuenta</span></li>
+      <li class="step-line done" aria-hidden="true"></li>
+      <li class="step current" aria-current="step"><span class="step-dot">2</span><span class="step-label">Tu perfil</span></li>
+      <li class="step-line" aria-hidden="true"></li>
+      <li class="step"><span class="step-dot">3</span><span class="step-label">Preferencias</span></li>
+    </ol>
+
+    <button type="button" class="help-btn" data-eb1="help" data-help="segmento" aria-label="Ayuda para elegir perfil">?</button>
+  </header>
+
+  <main class="onb-body" id="main-content">
+    <div class="onb-head">
+      <span class="eyebrow">Paso 2 de 3</span>
+      <!-- CAMBIAR AQUÍ: Pregunta de segmentación de tu caso -->
+      <h1 id="seg-title">¿Cómo te gusta viajar, <span id="segGreeting">viajero</span>?</h1>
+      <p>Elige el perfil que más se parece a ti. Así te mostramos solo lo que necesitas. Puedes cambiarlo cuando quieras.</p>
+    </div>
+
+    <div class="seg-grid" id="segmentGrid" role="radiogroup" aria-labelledby="seg-title"></div>
+  </main>
+
+  <footer class="onb-footer">
+    <div class="onb-footer-inner">
+      <p class="footer-hint" id="segmentHint" aria-live="polite">Selecciona un perfil para continuar.</p>
+      <div class="footer-actions">
+        <a href="index.html" class="btn btn-outline">Atrás</a>
+        <button type="button" class="btn btn-primary" id="segmentNext" disabled>Continuar →</button>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+  <script src="js/segmento.js"></script>
+</body>
+</html>

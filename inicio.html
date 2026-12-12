@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- CAMBIAR AQUÍ: Título de la pestaña Inicio -->
+  <title>Explora Perú · Inicio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="css/inicio.css">
+</head>
+<body data-page="inicio">
+  <a class="skip-link" href="#main-content">Saltar al contenido</a>
+
+  <!-- =========================================================================
+       PESTAÑA 1 DE LA APP: INICIO (inicio.html + css/inicio.css + js/inicio.js)
+       Muestra bienvenida personalizada según el segmento elegido en segmento.html
+       ========================================================================= -->
+  <div id="appHeaderSlot"></div>
+
+  <main class="app-main" id="main-content">
+    <p class="breadcrumb" id="breadcrumb">Inicio</p>
+
+    <!-- Hero personalizado por segmento (Prioriza el contenido) -->
+    <div class="hero" id="homeHero"></div>
+
+    <!-- Barra de progreso del usuario (Visibilidad del estado) -->
+    <div class="card next-step section" id="nextStepCard"></div>
+
+    <!-- Las 3 funcionalidades clave del segmento activo -->
+    <section class="section">
+      <div class="section-head">
+        <div>
+          <h2>Pensado para ti</h2>
+          <p id="featuresSub">Funciones clave para tu perfil</p>
+        </div>
+      </div>
+      <div class="feature-grid" id="featureGrid"></div>
+    </section>
+
+    <!-- Recomendaciones principales con transparencia de IA ("¿Por qué estos?") -->
+    <section class="section">
+      <div class="section-head">
+        <div>
+          <h2>Recomendados para ti</h2>
+          <p>Según tu perfil e intereses · <button type="button" class="link-btn" data-eb1="ai-why">¿Por qué estos?</button></p>
+        </div>
+        <a href="explorar.html" class="btn btn-outline btn-sm">Ver todo →</a>
+      </div>
+      <div class="place-grid" id="homeRecs"></div>
+    </section>
+  </main>
+
+  <div id="appBottomNavSlot"></div>
+
+  <script src="app.js"></script>
+  <script src="js/inicio.js"></script>
+</body>
+</html>

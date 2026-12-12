@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- CAMBIAR AQUÍ: Título de la ventana 3 (Personalización) -->
+  <title>Explora Perú · Personaliza tu experiencia</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="css/preferencias.css">
+</head>
+<body data-page="preferencias">
+
+  <!-- =========================================================================
+       VENTANA 3: PERSONALIZACIÓN E INCLUSIÓN
+       (preferencias.html + css/preferencias.css + js/preferencias.js)
+       ========================================================================= -->
+  <header class="onb-top">
+    <a href="segmento.html" class="brand">
+      <span class="brand-logo" id="prefBrandLogo">EP</span>
+      <span class="brand-name" id="prefBrandName">Explora Perú</span>
+    </a>
+
+    <ol class="stepper" aria-label="Progreso del registro">
+      <li class="step done"><span class="step-dot">✓</span><span class="step-label">Cuenta</span></li>
+      <li class="step-line done" aria-hidden="true"></li>
+      <li class="step done"><span class="step-dot">✓</span><span class="step-label">Tu perfil</span></li>
+      <li class="step-line done" aria-hidden="true"></li>
+      <li class="step current" aria-current="step"><span class="step-dot">3</span><span class="step-label">Preferencias</span></li>
+    </ol>
+
+    <button type="button" class="help-btn" data-eb1="help" data-help="preferencias" aria-label="Ayuda para personalizar">?</button>
+  </header>
+
+  <main class="onb-body" id="main-content">
+    <div class="onb-head">
+      <span class="eyebrow">Paso 3 de 3 · <span id="prefSegmentName"></span></span>
+      <h1 id="pref-title">Personaliza tu experiencia</h1>
+      <p>Cuéntanos qué te interesa y cómo prefieres ver la información.</p>
+    </div>
+
+    <div class="notice" id="prefNotice" hidden>
+      <span class="notice-icon">💡</span>
+      <span id="prefNoticeText"></span>
+    </div>
+
+    <div class="pref-section">
+      <!-- CAMBIAR AQUÍ: Pregunta de intereses del segmento -->
+      <h2>¿Qué te interesa?</h2>
+      <p>Elige todos los que quieras. La IA usará esto para recomendarte. <strong id="interestCount">0 seleccionados</strong></p>
+      <div class="chip-group" id="interestChips"></div>
+    </div>
+
+    <div class="pref-section">
+      <h2>¿Cómo prefieres ver la información?</h2>
+      <p>Diseño inclusivo: adapta la lectura a tu situación. Puedes cambiarlo después en Perfil.</p>
+      <div class="toggle-grid">
+        <label class="toggle-card">
+          <span><strong>🔠 Texto más grande</strong><small>Letras y botones más fáciles de leer</small></span>
+          <input type="checkbox" class="switch" data-pref="largeText">
+        </label>
+        <label class="toggle-card">
+          <span><strong>🌓 Alto contraste</strong><small>Ideal con mucha luz o baja visión</small></span>
+          <input type="checkbox" class="switch" data-pref="contrast">
+        </label>
+        <label class="toggle-card">
+          <span><strong>✨ Modo simple</strong><small>Solo lo esencial, menos distracciones</small></span>
+          <input type="checkbox" class="switch" data-pref="simple">
+        </label>
+        <label class="toggle-card">
+          <span><strong>📶 Modo sin conexión</strong><small>Guarda información para verla sin internet</small></span>
+          <input type="checkbox" class="switch" data-pref="offline">
+        </label>
+      </div>
+    </div>
+  </main>
+
+  <footer class="onb-footer">
+    <div class="onb-footer-inner">
+      <p class="footer-hint">Todo es opcional. Puedes <strong>omitir</strong> este paso.</p>
+      <div class="footer-actions">
+        <a href="segmento.html" class="btn btn-outline">Atrás</a>
+        <a href="inicio.html" class="btn btn-ghost">Omitir</a>
+        <button type="button" class="btn btn-primary" id="btnPrefsDone">Empezar →</button>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+  <script src="js/preferencias.js"></script>
+</body>
+</html>

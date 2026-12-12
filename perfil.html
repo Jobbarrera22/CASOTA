@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- CAMBIAR AQUÍ: Título de la pestaña Perfil -->
+  <title>Explora Perú · Mi perfil</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="css/perfil.css">
+</head>
+<body data-page="perfil">
+  <a class="skip-link" href="#main-content">Saltar al contenido</a>
+
+  <!-- =========================================================================
+       PESTAÑA 4 DE LA APP: PERFIL Y CONTROLES (perfil.html + css/perfil.css + js/perfil.js)
+       Diseño Inclusivo ("Deja al usuario mandar") + Control Humano-IA
+       ========================================================================= -->
+  <div id="appHeaderSlot"></div>
+
+  <main class="app-main" id="main-content">
+    <p class="breadcrumb" id="breadcrumb">Perfil</p>
+
+    <h1 class="page-title">Mi perfil</h1>
+    <p class="page-sub">Tú decides cómo se ve la app, qué compartes y cómo te ayuda la IA.</p>
+
+    <div class="two-col">
+      <div class="stack">
+        <!-- Datos de la sesión actual -->
+        <div class="card profile-card">
+          <span class="avatar avatar-lg" id="profileAvatar">EP</span>
+          <div>
+            <h2 id="profileName">Usuario</h2>
+            <p class="muted" id="profileEmail"></p>
+          </div>
+        </div>
+
+        <!-- Accesibilidad e Inclusión -->
+        <div class="card">
+          <h3 class="settings-title">Accesibilidad</h3>
+          <p class="muted small">Adapta la app a tu situación (luz, visión, conexión).</p>
+          <div class="setting-row">
+            <span><strong>🔠 Texto más grande</strong><small>Aumenta letras y botones</small></span>
+            <input type="checkbox" class="switch" data-pref="largeText" aria-label="Texto más grande">
+          </div>
+          <div class="setting-row">
+            <span><strong>🌓 Alto contraste</strong><small>Mejor lectura con mucha luz o baja visión</small></span>
+            <input type="checkbox" class="switch" data-pref="contrast" aria-label="Alto contraste">
+          </div>
+          <div class="setting-row">
+            <span><strong>✨ Modo simple</strong><small>Oculta elementos secundarios</small></span>
+            <input type="checkbox" class="switch" data-pref="simple" aria-label="Modo simple">
+          </div>
+          <div class="setting-row">
+            <span><strong>📶 Modo sin conexión</strong><small>Prioriza contenido guardado</small></span>
+            <input type="checkbox" class="switch" data-pref="offline" aria-label="Modo sin conexión">
+          </div>
+        </div>
+
+        <!-- Mecanismos de control del usuario sobre la IA -->
+        <div class="card">
+          <h3 class="settings-title">🤖 Asistente IA</h3>
+          <p class="muted small">La IA sugiere, tú decides.</p>
+          <div class="setting-row">
+            <span><strong>Recomendaciones de IA</strong><small>Desactívalo para explorar 100% manual</small></span>
+            <input type="checkbox" class="switch" id="aiToggle" aria-label="Activar recomendaciones de IA">
+          </div>
+          <div class="setting-row">
+            <span><strong>Criterio de recomendación</strong><small>Qué prioriza la IA al sugerir</small></span>
+            <select id="aiCriteria" class="select" aria-label="Criterio de recomendación">
+              <option value="equilibrado">Equilibrado</option>
+              <option value="ahorro">Menor precio</option>
+              <option value="rapidez">Menos tiempo</option>
+            </select>
+          </div>
+        </div>
+      </div>
+
+      <div class="stack">
+        <!-- Segmento elegido con opción de cambiarlo en cualquier momento -->
+        <div class="card">
+          <h3 class="settings-title">Mi perfil seleccionado</h3>
+          <div class="segment-mini" id="profileSegment" style="margin: 12px 0 16px;"></div>
+          <a href="segmento.html" class="btn btn-outline btn-sm btn-block">Cambiar perfil</a>
+          <a href="preferencias.html" class="btn btn-ghost btn-sm btn-block" style="margin-top: 8px;">Editar intereses</a>
+        </div>
+
+        <!-- Privacidad y prevención de errores -->
+        <div class="card">
+          <h3 class="settings-title">🔐 Privacidad y seguridad</h3>
+          <div class="setting-row">
+            <span><strong>Confirmar antes de pagar</strong><small>Evita acciones accidentales</small></span>
+            <input type="checkbox" class="switch" id="confirmToggle" aria-label="Confirmar antes de pagar">
+          </div>
+          <div class="setting-row">
+            <span><strong>Compartir mi ubicación</strong><small>Solo mientras uses la app</small></span>
+            <input type="checkbox" class="switch" id="locationToggle" aria-label="Compartir ubicación">
+          </div>
+        </div>
+
+        <button type="button" class="btn btn-danger btn-block" id="btnLogout">Cerrar sesión</button>
+      </div>
+    </div>
+  </main>
+
+  <div id="appBottomNavSlot"></div>
+
+  <script src="app.js"></script>
+  <script src="js/perfil.js"></script>
+</body>
+</html>

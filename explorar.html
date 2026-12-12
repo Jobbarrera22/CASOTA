@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- CAMBIAR AQUÍ: Título de la pestaña Explorar -->
+  <title>Explora Perú · Explorar</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="css/explorar.css">
+</head>
+<body data-page="explorar">
+  <a class="skip-link" href="#main-content">Saltar al contenido</a>
+
+  <!-- =========================================================================
+       PESTAÑA 2 DE LA APP: EXPLORAR (explorar.html + css/explorar.css + js/explorar.js)
+       Dan Brown: Clasificación Múltiple (búsqueda + categorías + filtros + orden)
+       ========================================================================= -->
+  <div id="appHeaderSlot"></div>
+
+  <main class="app-main" id="main-content">
+    <p class="breadcrumb" id="breadcrumb">Explorar</p>
+
+    <!-- CAMBIAR AQUÍ: Título y subtítulo del catálogo -->
+    <h1 class="page-title">Explora experiencias</h1>
+    <p class="page-sub">Busca, filtra y compara con el precio total y las condiciones a la vista.</p>
+
+    <div class="toolbar">
+      <div class="toolbar-row">
+        <div class="input-wrap search">
+          <span class="input-icon" aria-hidden="true">🔍</span>
+          <!-- CAMBIAR AQUÍ: Placeholder del buscador -->
+          <input type="search" id="searchInput" class="input" placeholder="Busca destinos, actividades o regiones..." aria-label="Buscar">
+        </div>
+
+        <select id="sortSelect" class="select" aria-label="Ordenar resultados">
+          <option value="recomendado">✨ Recomendado para ti</option>
+          <option value="precio">💰 Menor precio total</option>
+          <option value="rating">⭐ Mejor valorados</option>
+          <option value="esfuerzo">🚶 Menor esfuerzo físico</option>
+        </select>
+      </div>
+
+      <div class="chip-scroll" id="categoryChips" role="group" aria-label="Categorías"></div>
+      <div class="chip-scroll" id="quickFilters" role="group" aria-label="Filtros rápidos"></div>
+    </div>
+
+    <div class="notice" id="offlineNotice" hidden>
+      <span class="notice-icon">📶</span>
+      <span>Estás en <strong>modo sin conexión</strong>. Mostramos primero lo que puedes consultar sin internet.</span>
+    </div>
+
+    <div class="results-meta">
+      <span id="resultCount" aria-live="polite"></span>
+      <button type="button" class="link-btn" id="btnClearFilters">Limpiar filtros</button>
+    </div>
+
+    <div class="place-grid" id="resultsGrid"></div>
+  </main>
+
+  <div id="appBottomNavSlot"></div>
+
+  <script src="app.js"></script>
+  <script src="js/explorar.js"></script>
+</body>
+</html>

@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- CAMBIAR AQUÍ: Título de la pestaña Mis planes -->
+  <title>Explora Perú · Mis planes</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="css/planes.css">
+</head>
+<body data-page="planes">
+  <a class="skip-link" href="#main-content">Saltar al contenido</a>
+
+  <!-- =========================================================================
+       PESTAÑA 3 DE LA APP: MIS PLANES (planes.html + css/planes.css + js/planes.js)
+       Seguimiento de reservas, línea de estado, guardados offline y alternativas IA
+       ========================================================================= -->
+  <div id="appHeaderSlot"></div>
+
+  <main class="app-main" id="main-content">
+    <p class="breadcrumb" id="breadcrumb">Mis planes</p>
+
+    <!-- CAMBIAR AQUÍ: Ej. "Mis postulaciones", "Mis citas", "Mis pedidos" -->
+    <h1 class="page-title">Mis planes</h1>
+    <p class="page-sub">Sigue el estado de tus reservas y lo que guardaste para ver sin conexión.</p>
+
+    <div class="two-col">
+      <!-- Columna principal: reservas y su estado -->
+      <div class="stack" id="bookingList"></div>
+
+      <!-- Barra lateral: favoritos sin conexión + alternativas con IA -->
+      <aside class="stack">
+        <div class="card">
+          <h3 class="settings-title">♥ Guardados</h3>
+          <p class="muted small" style="margin-bottom: 8px;">Disponibles aunque pierdas la conexión.</p>
+          <div id="savedList"></div>
+        </div>
+
+        <div class="card decor">
+          <h3 class="settings-title">¿Cambió tu plan?</h3>
+          <p class="muted small" style="margin-bottom: 14px;">Si ocurre algo inesperado, te mostramos alternativas cercanas al instante.</p>
+          <button type="button" class="btn btn-dark btn-sm" data-eb1="open-ai" data-prompt="Mi plan cambió, ¿qué alternativas tengo?">
+            🔄 Ver alternativas con IA
+          </button>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <div id="appBottomNavSlot"></div>
+
+  <script src="app.js"></script>
+  <script src="js/planes.js"></script>
+</body>
+</html>
